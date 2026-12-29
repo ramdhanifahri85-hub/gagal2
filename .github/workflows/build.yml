@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip Catatan-Fai-project.zip -d project
+        run: unzip Catatan-Fai-project-files-only.zip -d project
 
       - name: Build APK
         run: cd project && gradle assembleDebug
